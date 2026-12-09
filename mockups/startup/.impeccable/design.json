@@ -1,0 +1,800 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-09T08:01:37Z",
+  "title": "Design System: Bhanu Sadhu — Separate Portfolio Preview",
+  "extensions": {
+    "colorMeta": {
+      "bg": {
+        "role": "neutral",
+        "displayName": "Bg",
+        "tonalRamp": [
+          "oklch(0.15 0.0010 106.4)",
+          "oklch(0.27 0.0018 106.4)",
+          "oklch(0.39 0.0026 106.4)",
+          "oklch(0.51 0.0026 106.4)",
+          "oklch(0.63 0.0026 106.4)",
+          "oklch(0.75 0.0026 106.4)",
+          "oklch(0.87 0.0019 106.4)",
+          "oklch(0.95 0.0007 106.4)"
+        ]
+      },
+      "surface": {
+        "role": "neutral",
+        "displayName": "Surface",
+        "tonalRamp": [
+          "oklch(0.15 0.0000 0.0)",
+          "oklch(0.27 0.0000 0.0)",
+          "oklch(0.39 0.0000 0.0)",
+          "oklch(0.51 0.0000 0.0)",
+          "oklch(0.63 0.0000 0.0)",
+          "oklch(0.75 0.0000 0.0)",
+          "oklch(0.87 0.0000 0.0)",
+          "oklch(0.95 0.0000 0.0)"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Ink",
+        "tonalRamp": [
+          "oklch(0.15 0.0015 286.0)",
+          "oklch(0.27 0.0026 286.0)",
+          "oklch(0.39 0.0038 286.0)",
+          "oklch(0.51 0.0039 286.0)",
+          "oklch(0.63 0.0039 286.0)",
+          "oklch(0.75 0.0039 286.0)",
+          "oklch(0.87 0.0028 286.0)",
+          "oklch(0.95 0.0011 286.0)"
+        ]
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "Muted",
+        "tonalRamp": [
+          "oklch(0.15 0.0047 280.2)",
+          "oklch(0.27 0.0085 280.2)",
+          "oklch(0.39 0.0123 280.2)",
+          "oklch(0.51 0.0127 280.2)",
+          "oklch(0.63 0.0127 280.2)",
+          "oklch(0.75 0.0127 280.2)",
+          "oklch(0.87 0.0091 280.2)",
+          "oklch(0.95 0.0035 280.2)"
+        ]
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "Line",
+        "tonalRamp": [
+          "oklch(0.15 0.0000 0.0)",
+          "oklch(0.27 0.0000 0.0)",
+          "oklch(0.39 0.0000 0.0)",
+          "oklch(0.51 0.0000 0.0)",
+          "oklch(0.63 0.0000 0.0)",
+          "oklch(0.75 0.0000 0.0)",
+          "oklch(0.87 0.0000 0.0)",
+          "oklch(0.95 0.0000 0.0)"
+        ]
+      },
+      "accent": {
+        "role": "secondary",
+        "displayName": "Accent",
+        "tonalRamp": [
+          "oklch(0.15 0.0493 302.4)",
+          "oklch(0.27 0.0887 302.4)",
+          "oklch(0.39 0.1282 302.4)",
+          "oklch(0.51 0.1315 302.4)",
+          "oklch(0.63 0.1315 302.4)",
+          "oklch(0.75 0.1315 302.4)",
+          "oklch(0.87 0.0949 302.4)",
+          "oklch(0.95 0.0365 302.4)"
+        ]
+      },
+      "soft": {
+        "role": "neutral",
+        "displayName": "Soft",
+        "tonalRamp": [
+          "oklch(0.15 0.0056 298.6)",
+          "oklch(0.27 0.0101 298.6)",
+          "oklch(0.39 0.0146 298.6)",
+          "oklch(0.51 0.0150 298.6)",
+          "oklch(0.63 0.0150 298.6)",
+          "oklch(0.75 0.0150 298.6)",
+          "oklch(0.87 0.0108 298.6)",
+          "oklch(0.95 0.0042 298.6)"
+        ]
+      },
+      "dark-bg": {
+        "role": "neutral",
+        "displayName": "Dark bg",
+        "tonalRamp": [
+          "oklch(0.15 0.0015 286.1)",
+          "oklch(0.27 0.0026 286.1)",
+          "oklch(0.39 0.0038 286.1)",
+          "oklch(0.51 0.0039 286.1)",
+          "oklch(0.63 0.0039 286.1)",
+          "oklch(0.75 0.0039 286.1)",
+          "oklch(0.87 0.0028 286.1)",
+          "oklch(0.95 0.0011 286.1)"
+        ]
+      },
+      "dark-surface": {
+        "role": "neutral",
+        "displayName": "Dark surface",
+        "tonalRamp": [
+          "oklch(0.15 0.0021 286.0)",
+          "oklch(0.27 0.0038 286.0)",
+          "oklch(0.39 0.0054 286.0)",
+          "oklch(0.51 0.0056 286.0)",
+          "oklch(0.63 0.0056 286.0)",
+          "oklch(0.75 0.0056 286.0)",
+          "oklch(0.87 0.0040 286.0)",
+          "oklch(0.95 0.0016 286.0)"
+        ]
+      },
+      "dark-ink": {
+        "role": "neutral",
+        "displayName": "Dark ink",
+        "tonalRamp": [
+          "oklch(0.15 0.0011 84.6)",
+          "oklch(0.27 0.0019 84.6)",
+          "oklch(0.39 0.0028 84.6)",
+          "oklch(0.51 0.0029 84.6)",
+          "oklch(0.63 0.0029 84.6)",
+          "oklch(0.75 0.0029 84.6)",
+          "oklch(0.87 0.0021 84.6)",
+          "oklch(0.95 0.0008 84.6)"
+        ]
+      },
+      "dark-muted": {
+        "role": "neutral",
+        "displayName": "Dark muted",
+        "tonalRamp": [
+          "oklch(0.15 0.0047 286.1)",
+          "oklch(0.27 0.0085 286.1)",
+          "oklch(0.39 0.0123 286.1)",
+          "oklch(0.51 0.0126 286.1)",
+          "oklch(0.63 0.0126 286.1)",
+          "oklch(0.75 0.0126 286.1)",
+          "oklch(0.87 0.0091 286.1)",
+          "oklch(0.95 0.0035 286.1)"
+        ]
+      },
+      "dark-line": {
+        "role": "neutral",
+        "displayName": "Dark line",
+        "tonalRamp": [
+          "oklch(0.15 0.0039 285.8)",
+          "oklch(0.27 0.0070 285.8)",
+          "oklch(0.39 0.0101 285.8)",
+          "oklch(0.51 0.0103 285.8)",
+          "oklch(0.63 0.0103 285.8)",
+          "oklch(0.75 0.0103 285.8)",
+          "oklch(0.87 0.0075 285.8)",
+          "oklch(0.95 0.0029 285.8)"
+        ]
+      },
+      "dark-accent": {
+        "role": "secondary",
+        "displayName": "Dark accent",
+        "tonalRamp": [
+          "oklch(0.15 0.0396 301.0)",
+          "oklch(0.27 0.0712 301.0)",
+          "oklch(0.39 0.1029 301.0)",
+          "oklch(0.51 0.1055 301.0)",
+          "oklch(0.63 0.1055 301.0)",
+          "oklch(0.75 0.1055 301.0)",
+          "oklch(0.87 0.0762 301.0)",
+          "oklch(0.95 0.0293 301.0)"
+        ]
+      },
+      "dark-soft": {
+        "role": "neutral",
+        "displayName": "Dark soft",
+        "tonalRamp": [
+          "oklch(0.15 0.0120 294.7)",
+          "oklch(0.27 0.0216 294.7)",
+          "oklch(0.39 0.0312 294.7)",
+          "oklch(0.51 0.0320 294.7)",
+          "oklch(0.63 0.0320 294.7)",
+          "oklch(0.75 0.0320 294.7)",
+          "oklch(0.87 0.0231 294.7)",
+          "oklch(0.95 0.0089 294.7)"
+        ]
+      },
+      "map-land": {
+        "role": "neutral",
+        "displayName": "Map land",
+        "tonalRamp": [
+          "oklch(0.15 0.0037 279.7)",
+          "oklch(0.27 0.0066 279.7)",
+          "oklch(0.39 0.0096 279.7)",
+          "oklch(0.51 0.0098 279.7)",
+          "oklch(0.63 0.0098 279.7)",
+          "oklch(0.75 0.0098 279.7)",
+          "oklch(0.87 0.0071 279.7)",
+          "oklch(0.95 0.0027 279.7)"
+        ]
+      },
+      "dark-map-land": {
+        "role": "neutral",
+        "displayName": "Dark map land",
+        "tonalRamp": [
+          "oklch(0.15 0.0061 285.7)",
+          "oklch(0.27 0.0110 285.7)",
+          "oklch(0.39 0.0158 285.7)",
+          "oklch(0.51 0.0162 285.7)",
+          "oklch(0.63 0.0162 285.7)",
+          "oklch(0.75 0.0162 285.7)",
+          "oklch(0.87 0.0117 285.7)",
+          "oklch(0.95 0.0045 285.7)"
+        ]
+      },
+      "chip-lilac-bg": {
+        "role": "secondary",
+        "displayName": "Chip lilac bg",
+        "tonalRamp": [
+          "oklch(0.15 0.0113 307.1)",
+          "oklch(0.27 0.0204 307.1)",
+          "oklch(0.39 0.0294 307.1)",
+          "oklch(0.51 0.0302 307.1)",
+          "oklch(0.63 0.0302 307.1)",
+          "oklch(0.75 0.0302 307.1)",
+          "oklch(0.87 0.0218 307.1)",
+          "oklch(0.95 0.0084 307.1)"
+        ]
+      },
+      "chip-lilac-ink": {
+        "role": "secondary",
+        "displayName": "Chip lilac ink",
+        "tonalRamp": [
+          "oklch(0.15 0.0233 304.5)",
+          "oklch(0.27 0.0419 304.5)",
+          "oklch(0.39 0.0606 304.5)",
+          "oklch(0.51 0.0621 304.5)",
+          "oklch(0.63 0.0621 304.5)",
+          "oklch(0.75 0.0621 304.5)",
+          "oklch(0.87 0.0449 304.5)",
+          "oklch(0.95 0.0173 304.5)"
+        ]
+      },
+      "chip-teal-bg": {
+        "role": "secondary",
+        "displayName": "Chip teal bg",
+        "tonalRamp": [
+          "oklch(0.15 0.0060 192.1)",
+          "oklch(0.27 0.0108 192.1)",
+          "oklch(0.39 0.0156 192.1)",
+          "oklch(0.51 0.0160 192.1)",
+          "oklch(0.63 0.0160 192.1)",
+          "oklch(0.75 0.0160 192.1)",
+          "oklch(0.87 0.0116 192.1)",
+          "oklch(0.95 0.0044 192.1)"
+        ]
+      },
+      "chip-teal-ink": {
+        "role": "secondary",
+        "displayName": "Chip teal ink",
+        "tonalRamp": [
+          "oklch(0.15 0.0189 195.4)",
+          "oklch(0.27 0.0340 195.4)",
+          "oklch(0.39 0.0491 195.4)",
+          "oklch(0.51 0.0504 195.4)",
+          "oklch(0.63 0.0504 195.4)",
+          "oklch(0.75 0.0504 195.4)",
+          "oklch(0.87 0.0364 195.4)",
+          "oklch(0.95 0.0140 195.4)"
+        ]
+      },
+      "chip-sand-bg": {
+        "role": "secondary",
+        "displayName": "Chip sand bg",
+        "tonalRamp": [
+          "oklch(0.15 0.0135 89.4)",
+          "oklch(0.27 0.0243 89.4)",
+          "oklch(0.39 0.0351 89.4)",
+          "oklch(0.51 0.0360 89.4)",
+          "oklch(0.63 0.0360 89.4)",
+          "oklch(0.75 0.0360 89.4)",
+          "oklch(0.87 0.0260 89.4)",
+          "oklch(0.95 0.0100 89.4)"
+        ]
+      },
+      "chip-sand-ink": {
+        "role": "secondary",
+        "displayName": "Chip sand ink",
+        "tonalRamp": [
+          "oklch(0.15 0.0243 86.8)",
+          "oklch(0.27 0.0438 86.8)",
+          "oklch(0.39 0.0633 86.8)",
+          "oklch(0.51 0.0649 86.8)",
+          "oklch(0.63 0.0649 86.8)",
+          "oklch(0.75 0.0649 86.8)",
+          "oklch(0.87 0.0469 86.8)",
+          "oklch(0.95 0.0180 86.8)"
+        ]
+      },
+      "chip-mauve-bg": {
+        "role": "secondary",
+        "displayName": "Chip mauve bg",
+        "tonalRamp": [
+          "oklch(0.15 0.0084 312.2)",
+          "oklch(0.27 0.0151 312.2)",
+          "oklch(0.39 0.0217 312.2)",
+          "oklch(0.51 0.0223 312.2)",
+          "oklch(0.63 0.0223 312.2)",
+          "oklch(0.75 0.0223 312.2)",
+          "oklch(0.87 0.0161 312.2)",
+          "oklch(0.95 0.0062 312.2)"
+        ]
+      },
+      "chip-mauve-ink": {
+        "role": "secondary",
+        "displayName": "Chip mauve ink",
+        "tonalRamp": [
+          "oklch(0.15 0.0316 316.0)",
+          "oklch(0.27 0.0568 316.0)",
+          "oklch(0.39 0.0821 316.0)",
+          "oklch(0.51 0.0842 316.0)",
+          "oklch(0.63 0.0842 316.0)",
+          "oklch(0.75 0.0842 316.0)",
+          "oklch(0.87 0.0608 316.0)",
+          "oklch(0.95 0.0234 316.0)"
+        ]
+      },
+      "chip-rose-bg": {
+        "role": "secondary",
+        "displayName": "Chip rose bg",
+        "tonalRamp": [
+          "oklch(0.15 0.0065 349.5)",
+          "oklch(0.27 0.0117 349.5)",
+          "oklch(0.39 0.0169 349.5)",
+          "oklch(0.51 0.0173 349.5)",
+          "oklch(0.63 0.0173 349.5)",
+          "oklch(0.75 0.0173 349.5)",
+          "oklch(0.87 0.0125 349.5)",
+          "oklch(0.95 0.0048 349.5)"
+        ]
+      },
+      "chip-rose-ink": {
+        "role": "secondary",
+        "displayName": "Chip rose ink",
+        "tonalRamp": [
+          "oklch(0.15 0.0314 0.3)",
+          "oklch(0.27 0.0565 0.3)",
+          "oklch(0.39 0.0816 0.3)",
+          "oklch(0.51 0.0837 0.3)",
+          "oklch(0.63 0.0837 0.3)",
+          "oklch(0.75 0.0837 0.3)",
+          "oklch(0.87 0.0604 0.3)",
+          "oklch(0.95 0.0232 0.3)"
+        ]
+      },
+      "chip-blue-bg": {
+        "role": "secondary",
+        "displayName": "Chip blue bg",
+        "tonalRamp": [
+          "oklch(0.15 0.0067 261.3)",
+          "oklch(0.27 0.0121 261.3)",
+          "oklch(0.39 0.0175 261.3)",
+          "oklch(0.51 0.0179 261.3)",
+          "oklch(0.63 0.0179 261.3)",
+          "oklch(0.75 0.0179 261.3)",
+          "oklch(0.87 0.0130 261.3)",
+          "oklch(0.95 0.0050 261.3)"
+        ]
+      },
+      "chip-blue-ink": {
+        "role": "secondary",
+        "displayName": "Chip blue ink",
+        "tonalRamp": [
+          "oklch(0.15 0.0253 268.4)",
+          "oklch(0.27 0.0456 268.4)",
+          "oklch(0.39 0.0659 268.4)",
+          "oklch(0.51 0.0675 268.4)",
+          "oklch(0.63 0.0675 268.4)",
+          "oklch(0.75 0.0675 268.4)",
+          "oklch(0.87 0.0488 268.4)",
+          "oklch(0.95 0.0188 268.4)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Greeting",
+        "purpose": "The compact homepage introduction."
+      },
+      "headline": {
+        "displayName": "Overview heading",
+        "purpose": "Projects and About section headings."
+      },
+      "directory-title": {
+        "displayName": "Directory title",
+        "purpose": "Work, Projects, and About page titles."
+      },
+      "body": {
+        "displayName": "Reading copy",
+        "purpose": "Short paragraphs and directory summaries."
+      },
+      "detail-body": {
+        "displayName": "Detailed reading",
+        "purpose": "Longer project and experience evidence."
+      },
+      "label": {
+        "displayName": "Compact label",
+        "purpose": "Chips, tabs, and overview metadata."
+      }
+    },
+    "shadows": [
+      {
+        "name": "modal",
+        "value": "0 20px 80px rgb(0 0 0 / .2)",
+        "purpose": "Native search and screenshot dialogs only."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-out",
+        "value": "cubic-bezier(.22,1,.36,1)",
+        "purpose": "Project-image hover easing."
+      },
+      {
+        "name": "project-image",
+        "value": "220ms",
+        "purpose": "Image scale to 1.025 on pointer hover."
+      },
+      {
+        "name": "disclosure",
+        "value": "150ms ease-out",
+        "purpose": "Directory chevron rotation."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "animation: none !important; transition: none !important; scroll-behavior: auto !important",
+        "purpose": "Remove motion when the preference is enabled."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "compact-desktop",
+        "value": "1100px"
+      },
+      {
+        "name": "navigation",
+        "value": "900px"
+      },
+      {
+        "name": "directory-tablet",
+        "value": "850px"
+      },
+      {
+        "name": "overview-tablet",
+        "value": "800px"
+      },
+      {
+        "name": "mobile",
+        "value": "600px"
+      },
+      {
+        "name": "narrow-mobile",
+        "value": "360px"
+      }
+    ],
+    "focus": {
+      "outline": "2px solid var(--accent)",
+      "outlineOffset": "5px"
+    },
+    "backdrop": "rgb(15 14 19 / .62)",
+    "scope": {
+      "directory": "mockups/startup",
+      "contract": "mockups/startup/CONCEPT.md",
+      "styles": [
+        "mockups/startup/portfolio.css",
+        "mockups/startup/directory-pages.css",
+        "mockups/startup/detail-pages.css"
+      ],
+      "reviewArtifacts": "output/gauri-final-check/",
+      "originalSiteUnchanged": true
+    },
+    "colorRampPurpose": "Derived preview ramps, not additional implementation tokens.",
+    "assets": {
+      "rasters": [
+        {
+          "path": "/assets/accord/fragrance.jpg",
+          "source": "public/accord/fragrance.jpg",
+          "category": "product-screenshot",
+          "provenance": "Pre-existing repository asset; reused without pixel edits in this preview."
+        },
+        {
+          "path": "/assets/accord/home.jpg",
+          "source": "public/accord/home.jpg",
+          "category": "product-screenshot",
+          "provenance": "Pre-existing repository asset; reused without pixel edits in this preview."
+        },
+        {
+          "path": "/assets/accord/scan.jpg",
+          "source": "public/accord/scan.jpg",
+          "category": "product-screenshot",
+          "provenance": "Pre-existing repository asset; reused without pixel edits in this preview."
+        },
+        {
+          "path": "/assets/bhanu.jpg",
+          "source": "public/bhanu.jpg",
+          "category": "portrait",
+          "provenance": "Pre-existing repository asset; reused without pixel edits in this preview."
+        },
+        {
+          "path": "/assets/cambio/home.jpg",
+          "source": "public/cambio/home.jpg",
+          "category": "product-screenshot",
+          "provenance": "Pre-existing repository asset; reused without pixel edits in this preview."
+        },
+        {
+          "path": "/assets/cambio/round.jpg",
+          "source": "public/cambio/round.jpg",
+          "category": "product-screenshot",
+          "provenance": "Pre-existing repository asset; reused without pixel edits in this preview."
+        },
+        {
+          "path": "/assets/cambio/table.jpg",
+          "source": "public/cambio/table.jpg",
+          "category": "product-screenshot",
+          "provenance": "Pre-existing repository asset; reused without pixel edits in this preview."
+        },
+        {
+          "path": "/assets/dishwise/dish.jpg",
+          "source": "public/dishwise/dish.jpg",
+          "category": "product-screenshot",
+          "provenance": "Pre-existing repository asset; reused without pixel edits in this preview."
+        },
+        {
+          "path": "/assets/dishwise/home.jpg",
+          "source": "public/dishwise/home.jpg",
+          "category": "product-screenshot",
+          "provenance": "Pre-existing repository asset; reused without pixel edits in this preview."
+        },
+        {
+          "path": "/assets/dishwise/menu.jpg",
+          "source": "public/dishwise/menu.jpg",
+          "category": "product-screenshot",
+          "provenance": "Pre-existing repository asset; reused without pixel edits in this preview."
+        },
+        {
+          "path": "/assets/fragrances/coffee-whiskey.webp",
+          "source": "public/fragrances/coffee-whiskey.webp",
+          "category": "fragrance-bottle",
+          "provenance": "Pre-existing repository asset; reused without pixel edits in this preview."
+        },
+        {
+          "path": "/assets/fragrances/cypress-grapevine.png",
+          "source": "public/fragrances/cypress-grapevine.png",
+          "category": "fragrance-bottle",
+          "provenance": "Pre-existing repository asset; reused without pixel edits in this preview."
+        },
+        {
+          "path": "/assets/fragrances/ombre-leather.png",
+          "source": "public/fragrances/ombre-leather.png",
+          "category": "fragrance-bottle",
+          "provenance": "Pre-existing repository asset; reused without pixel edits in this preview."
+        },
+        {
+          "path": "/assets/fragrances/santal-33.png",
+          "source": "public/fragrances/santal-33.png",
+          "category": "fragrance-bottle",
+          "provenance": "Pre-existing repository asset; reused without pixel edits in this preview."
+        },
+        {
+          "path": "/assets/fragrances/stronger-with-you.webp",
+          "source": "public/fragrances/stronger-with-you.webp",
+          "category": "fragrance-bottle",
+          "provenance": "Pre-existing repository asset; reused without pixel edits in this preview."
+        },
+        {
+          "path": "/assets/posters/ghajini.jpg",
+          "source": "public/posters/ghajini.jpg",
+          "category": "film-poster",
+          "provenance": "Pre-existing repository asset; reused without pixel edits in this preview."
+        },
+        {
+          "path": "/assets/posters/leo.jpg",
+          "source": "public/posters/leo.jpg",
+          "category": "film-poster",
+          "provenance": "Pre-existing repository asset; reused without pixel edits in this preview."
+        },
+        {
+          "path": "/assets/posters/mersal.jpg",
+          "source": "public/posters/mersal.jpg",
+          "category": "film-poster",
+          "provenance": "Pre-existing repository asset; reused without pixel edits in this preview."
+        },
+        {
+          "path": "/assets/posters/vip.jpg",
+          "source": "public/posters/vip.jpg",
+          "category": "film-poster",
+          "provenance": "Pre-existing repository asset; reused without pixel edits in this preview."
+        },
+        {
+          "path": "/assets/posters/vishwanath-and-sons.jpg",
+          "source": "public/posters/vishwanath-and-sons.jpg",
+          "category": "film-poster",
+          "provenance": "Pre-existing repository asset; reused without pixel edits in this preview."
+        },
+        {
+          "path": "/assets/replay/home.jpg",
+          "source": "public/replay/home.jpg",
+          "category": "product-screenshot",
+          "provenance": "Pre-existing repository asset; reused without pixel edits in this preview."
+        },
+        {
+          "path": "/assets/replay/lobby.jpg",
+          "source": "public/replay/lobby.jpg",
+          "category": "product-screenshot",
+          "provenance": "Pre-existing repository asset; reused without pixel edits in this preview."
+        },
+        {
+          "path": "/assets/replay/round.jpg",
+          "source": "public/replay/round.jpg",
+          "category": "product-screenshot",
+          "provenance": "Pre-existing repository asset; reused without pixel edits in this preview."
+        },
+        {
+          "path": "/assets/replit/guide.jpg",
+          "source": "public/replit/guide.jpg",
+          "category": "product-screenshot",
+          "provenance": "Pre-existing repository asset; reused without pixel edits in this preview."
+        },
+        {
+          "path": "/assets/replit/home.jpg",
+          "source": "public/replit/home.jpg",
+          "category": "product-screenshot",
+          "provenance": "Pre-existing repository asset; reused without pixel edits in this preview."
+        },
+        {
+          "path": "/assets/replit/wall.jpg",
+          "source": "public/replit/wall.jpg",
+          "category": "product-screenshot",
+          "provenance": "Pre-existing repository asset; reused without pixel edits in this preview."
+        },
+        {
+          "path": "/assets/scentlens/home.jpg",
+          "source": "public/scentlens/home.jpg",
+          "category": "product-screenshot",
+          "provenance": "Pre-existing repository asset; reused without pixel edits in this preview."
+        },
+        {
+          "path": "/assets/scentlens/result.jpg",
+          "source": "public/scentlens/result.jpg",
+          "category": "product-screenshot",
+          "provenance": "Pre-existing repository asset; reused without pixel edits in this preview."
+        },
+        {
+          "path": "/assets/scentlens/results.jpg",
+          "source": "public/scentlens/results.jpg",
+          "category": "product-screenshot",
+          "provenance": "Pre-existing repository asset; reused without pixel edits in this preview."
+        }
+      ],
+      "fonts": {
+        "family": "Manrope",
+        "upstream": "https://github.com/googlefonts/manrope",
+        "license": "SIL Open Font License 1.1",
+        "licenseSource": "mockups/startup/assets/OFL.txt",
+        "licenseDeployed": "/assets/OFL.txt",
+        "files": [
+          {
+            "source": "mockups/startup/assets/manrope-regular.ttf",
+            "path": "/assets/manrope-regular.ttf",
+            "weight": 400
+          },
+          {
+            "source": "mockups/startup/assets/manrope-semibold.ttf",
+            "path": "/assets/manrope-semibold.ttf",
+            "weight": 600
+          },
+          {
+            "source": "mockups/startup/assets/manrope-extrabold.ttf",
+            "path": "/assets/manrope-extrabold.ttf",
+            "weight": 800
+          }
+        ]
+      },
+      "fragranceSourceRecord": "public/fragrances/sources.json",
+      "map": {
+        "source": "src/lib/worldDots.ts",
+        "renderer": "mockups/startup/world-map.mjs",
+        "provenance": "Existing Natural Earth land-dot grid and personal place coordinates."
+      }
+    }
+  },
+  "components": [
+    {
+      "name": "Primary action",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "The compact high-contrast resume or deeper-reading action.",
+      "html": "<button class=\"ds-primary\">View Resume</button>",
+      "css": ".ds-primary{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:10px 20px;border-radius:999px;font:600 13px/1.5 Manrope,sans-serif;text-decoration:none;cursor:pointer;background:var(--ink,#171719);color:var(--bg,#f5f5f3);border:1px solid var(--ink,#171719)}.ds-primary:hover{background:var(--accent,#684395);border-color:var(--accent,#684395);color:var(--surface,#fff)}.ds-primary:focus-visible{outline:2px solid var(--accent,#684395);outline-offset:5px}"
+    },
+    {
+      "name": "Secondary action",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "An outlined companion action such as Contact me or LinkedIn.",
+      "html": "<button class=\"ds-secondary\">Contact me</button>",
+      "css": ".ds-secondary{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:10px 20px;border-radius:999px;font:600 13px/1.5 Manrope,sans-serif;text-decoration:none;cursor:pointer;background:transparent;color:var(--ink,#171719);border:1px solid var(--line,#e3e3e3)}.ds-secondary:hover{background:var(--soft,#eeebf6);border-color:var(--soft,#eeebf6)}.ds-secondary:focus-visible{outline:2px solid var(--accent,#684395);outline-offset:5px}"
+    },
+    {
+      "name": "Skill chip",
+      "kind": "chip",
+      "refersTo": "skill-chip",
+      "description": "A selected real skill that links to the full skill group.",
+      "html": "<a class=\"ds-chip\" href=\"/about/#skill-product\">Product strategy</a>",
+      "css": ".ds-chip{display:inline-block;min-height:34px;border-radius:999px;padding:7px 12px;font:600 13px/1.55 Manrope,sans-serif;background:#e6dcf1;color:#443457;text-decoration:none}.ds-chip:hover{filter:brightness(.95);color:var(--ink,#171719)}.ds-chip:focus-visible{outline:2px solid var(--accent,#684395);outline-offset:5px}"
+    },
+    {
+      "name": "Overview panel",
+      "kind": "card",
+      "refersTo": "overview-panel",
+      "description": "A quiet surface containing one part of the personal snapshot.",
+      "html": "<section class=\"ds-panel\"><h3>Skills</h3><p>Product &amp; Software</p></section>",
+      "css": ".ds-panel{padding:23px;background:var(--surface,#fff);color:var(--ink,#171719);border:1px solid var(--line,#e3e3e3);border-radius:16px;font-family:Manrope,sans-serif}.ds-panel h3{margin:0 0 18px;font-size:14px;font-weight:600;color:var(--muted,#62636b);letter-spacing:0}.ds-panel p{margin:0;font-size:15px;line-height:1.65}"
+    },
+    {
+      "name": "Search field",
+      "kind": "input",
+      "refersTo": "search-input",
+      "description": "The native search dialog field, with a persistent label.",
+      "html": "<label class=\"ds-search-label\" for=\"ds-search\">Search projects, experience, skills, and interests</label><input class=\"ds-search\" id=\"ds-search\" type=\"search\" placeholder=\"Projects, experience, skills…\">",
+      "css": ".ds-search-label{display:block;margin-bottom:10px;font:400 13px/1.65 Manrope,sans-serif;color:var(--muted,#62636b)}.ds-search{width:100%;font:400 16px/1.65 Manrope,sans-serif;padding:13px 16px;background:var(--bg,#f5f5f3);color:var(--ink,#171719);border:1px solid var(--line,#e3e3e3);border-radius:10px;caret-color:var(--accent,#684395)}.ds-search::placeholder{color:var(--muted,#62636b)}.ds-search:focus-visible{outline:2px solid var(--accent,#684395);outline-offset:5px}"
+    },
+    {
+      "name": "Navigation shell",
+      "kind": "nav",
+      "description": "A quiet top shell with text navigation and restrained rounding.",
+      "html": "<nav class=\"ds-nav\" aria-label=\"Preview navigation\"><a class=\"ds-name\" href=\"/\">Bhanu Sadhu</a><div><a href=\"/work/\">Work</a><a href=\"/projects/\">Projects</a><a href=\"/about/\">About</a></div></nav>",
+      "css": ".ds-nav{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:20px;min-height:70px;padding:12px 32px;background:var(--surface,#fff);border:1px solid var(--line,#e3e3e3);border-top:0;border-radius:0 0 22px 22px;font-family:Manrope,sans-serif}.ds-nav div{display:flex;gap:32px}.ds-nav a{font-size:14px;color:var(--muted,#62636b);text-decoration:none;padding-block:10px}.ds-nav .ds-name{font-size:15px;font-weight:800;color:var(--ink,#171719)}.ds-nav a:hover{color:var(--ink,#171719)}.ds-nav a:focus-visible{outline:2px solid var(--accent,#684395);outline-offset:5px}"
+    },
+    {
+      "name": "Resume tabs",
+      "kind": "custom",
+      "refersTo": "resume-tab-selected",
+      "description": "Compact tabs; selection is immediate and the real control supports arrow keys.",
+      "html": "<div class=\"ds-tabs\" role=\"tablist\" aria-label=\"Resume sections\"><button class=\"ds-tab\" role=\"tab\" aria-selected=\"true\">Experience</button><button class=\"ds-tab\" role=\"tab\" aria-selected=\"false\" tabindex=\"-1\">Education</button><button class=\"ds-tab\" role=\"tab\" aria-selected=\"false\" tabindex=\"-1\">Leadership</button></div>",
+      "css": ".ds-tabs{display:flex;flex-wrap:wrap;gap:4px}.ds-tab{font:600 13px/1.4 Manrope,sans-serif;min-height:34px;padding:7px 10px;border:0;border-radius:999px;background:var(--bg,#f5f5f3);color:var(--ink,#171719);cursor:pointer}.ds-tab[aria-selected=true]{background:var(--ink,#171719);color:var(--bg,#f5f5f3)}.ds-tab:focus-visible{outline:2px solid var(--accent,#684395);outline-offset:5px}"
+    },
+    {
+      "name": "Directory disclosure",
+      "kind": "custom",
+      "description": "A native row with its detail retained behind a concise summary.",
+      "html": "<details class=\"ds-disclosure\"><summary><span><strong>Product Space</strong><small>Product Management Lead</small></span><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" aria-hidden=\"true\"><path d=\"m6 9 6 6 6-6\"/></svg></summary><p>Lead a six-person team on a product engagement with CatchBack Cards (YC W26), a collectibles startup.</p></details>",
+      "css": ".ds-disclosure{font-family:Manrope,sans-serif;color:var(--ink,#171719);border-bottom:1px solid var(--line,#e3e3e3)}.ds-disclosure summary{display:flex;justify-content:space-between;align-items:center;gap:24px;padding-block:20px;list-style:none;cursor:pointer}.ds-disclosure summary::-webkit-details-marker{display:none}.ds-disclosure strong{display:block;font-size:17px;font-weight:600;line-height:1.5}.ds-disclosure small{display:block;font-size:14px;line-height:1.65;color:var(--muted,#62636b);margin-top:4px}.ds-disclosure svg{width:18px;height:18px;flex:none;transition:transform 150ms ease-out}.ds-disclosure[open] svg{transform:rotate(180deg)}.ds-disclosure p{font-size:15px;line-height:1.75;color:var(--muted,#62636b);margin:0;padding-bottom:25px}.ds-disclosure summary:focus-visible{outline:2px solid var(--accent,#684395);outline-offset:5px}@media(prefers-reduced-motion:reduce){.ds-disclosure svg{transition:none}}"
+    }
+  ],
+  "narrative": {
+    "northStar": "A concise personal overview",
+    "overview": "Gauri Menon’s compact personal composition is the primary reference: a portrait introduction, three project previews, and a Skills / Resume / Where snapshot. The neutral canvas and restrained panels keep the work readable; rounded actions and muted lavender carry the smaller Beacons influence.\n\nThis system belongs only to the separate preview in mockups/startup. It does not redefine the original website. Its structure and copy remain governed by CONCEPT.md; portfolio.css, directory-pages.css, and detail-pages.css are the implementation sources.",
+    "keyCharacteristics": [
+      "A short homepage with direct routes to the full content.",
+      "One portrait, actual product screenshots, and existing personal favorites.",
+      "Neutral light and dark themes with small colored skill chips.",
+      "Upright media, compact type, visible focus, and immediate tab changes."
+    ],
+    "rules": [
+      {
+        "name": "The Small Accent Rule",
+        "body": "Keep accent color on controls, links, chips, and map details rather than broad promotional fields.",
+        "section": "colors"
+      }
+    ],
+    "dos": [
+      "Do keep Product & Software equally visible.",
+      "Do use the real portrait once and preserve the existing product, poster, and bottle assets.",
+      "Do send detailed reading to Work, Projects, About, or the matching detail page.",
+      "Do preserve keyboard navigation, visible focus, reduced motion, and deep links into tabs and disclosures."
+    ],
+    "donts": [
+      "Do not turn the overview into tall marketing sections or a product-stack hero.",
+      "Do not add decorative arrows, hover underlines, rotated images, or an animated logo.",
+      "Do not invent metrics, affiliations, testimonials, or replacement imagery.",
+      "Do not apply this preview’s tokens to the original site."
+    ]
+  }
+}

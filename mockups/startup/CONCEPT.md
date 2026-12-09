@@ -55,6 +55,8 @@ No generated imagery, stock people, invented claims, backend, or analytics.
 - Deploy only with `vercel deploy --prebuilt --prod --cwd output/startup-site`
   after checking `.vercel/project.json` names `bhanu-startup-preview`.
 - Public preview: https://bhanu-startup-preview.vercel.app/
+- Current deployment: `dpl_6ezPm3aZ3vTiNcbz6FHzvoic4qH8`.
+- Original production remains `dpl_FUQDg6ECvVh7uckBdL6A4PHTu1x7`.
 - All pages are noindex; named bulk crawlers are blocked in robots and the
   separate project’s Vercel AI Crawlers setting is Deny. No dynamic requests.
 - The explicit Build Output API routes preserve real HTTP 404s.
@@ -67,8 +69,13 @@ The new homepage matches Gauri’s three-band composition and approximately two
 screens of desktop content. Independent review confirmed the intended direction;
 the faint map dots were strengthened. Full content remains behind direct links.
 Directory pages passed 24 browser combinations: three pages, four widths, two
-themes. Main/detail interaction verification and final hosted checks accompany
-the deployment checkpoint. Testing uses Chromium viewport emulation.
+themes. Homepage interactions pass at 1440, 1024, 768, 390, and 320px; all twelve
+detail routes pass at 1440 and 390px. The final independent visual verdict is ship.
+The static verifier checks 17 pages and 485 links. Hosted browser checks pass at
+1440 and 390px, including search navigation, repeated selections, persisted theme,
+and deep links. All fifteen content routes return 200, unknown/private paths 404,
+and GPTBot 403. No-JavaScript navigation and resume tabs remain accessible at
+320px without overflow. Testing uses Chromium viewport emulation.
 
 The general marketing-site inspector flags the deliberately small heading,
 compact typography, panels, and subtle row separators. Those are explicit
