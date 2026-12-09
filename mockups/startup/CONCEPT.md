@@ -7,10 +7,14 @@ preview. This does not authorize replacing bhanusadhu.com or merging into main.
 
 https://bhanu-startup-preview.vercel.app/
 
-Deployment: `dpl_H2zBLcEA6oLzzdp6sxYmSLE5zG32` on the separate
+Deployment: `dpl_BhKUUnthgoi1nH4YcwNQiQe71a7S` on the separate
 `bhanu-startup-preview` Vercel project. Standard browser request returns 200;
 GPTBot returns 403. The published robots file includes the named bot block.
 Unknown URLs return the designed 404 page with HTTP 404.
+The concise update passes live browser checks at 1440 and 390px, including
+personal tabs, picture links, repeated selections, search, and keyboard controls.
+All 12 detail routes return 200. The original site's production deployment
+remains `dpl_FUQDg6ECvVh7uckBdL6A4PHTu1x7`.
 
 ## Complete-site verification
 
