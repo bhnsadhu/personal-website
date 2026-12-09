@@ -118,6 +118,29 @@
     }));
   }
 
+  const resumeTabs = [...document.querySelectorAll('.resume-tab')];
+  resumeTabs.forEach((tab, index) => {
+    tab.addEventListener('click', () => {
+      resumeTabs.forEach((other) => {
+        const selected = other === tab;
+        other.setAttribute('aria-selected', String(selected));
+        other.tabIndex = selected ? 0 : -1;
+        document.getElementById(other.getAttribute('aria-controls')).hidden = !selected;
+      });
+    });
+    tab.addEventListener('keydown', (event) => {
+      let next;
+      if (event.key === 'ArrowRight') next = (index + 1) % resumeTabs.length;
+      else if (event.key === 'ArrowLeft') next = (index + resumeTabs.length - 1) % resumeTabs.length;
+      else if (event.key === 'Home') next = 0;
+      else if (event.key === 'End') next = resumeTabs.length - 1;
+      else return;
+      event.preventDefault();
+      resumeTabs[next].focus();
+      resumeTabs[next].click();
+    });
+  });
+
   if ('IntersectionObserver' in window) {
     const observer = new IntersectionObserver((entries) => {
       entries.forEach(({isIntersecting, target}) => {

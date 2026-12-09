@@ -27,6 +27,11 @@ intentional reference choices, overriding the design skill's generic prohibition
   concrete product proof. Keep copy concise and demonstrate the work.
 - https://posthog.com/ — researched page content: organize around what visitors
   want to accomplish. Keep every example and proof claim honest.
+- https://www.gaurimenon.com/ — the user's second reference, for personal content
+  organization. Its Experience / Education / Leadership selector becomes a
+  compact resume browser inside the dark section. Product and Software skill
+  summaries sit beside the biography. All personal content remains Bhanu's own.
+  Beacons remains the visual reference; no Gauri restyle is applied.
 - https://vercel.com/docs/project-configuration/git-configuration — branch-specific
   `git.deploymentEnabled` keeps pushes from creating deployments.
 
@@ -43,7 +48,8 @@ intentional reference choices, overriding the design skill's generic prohibition
 - Contact: Summer 2027 internships in Product & Software, equally weighted.
 
 No fabricated testimonials, investor affiliations, funding claims, or new metrics.
-No live contact form, analytics, backend, or live statistics requests. Project
+No live contact form, analytics, backend, or live statistics requests. The single
+portrait, product screenshots, and resume are existing repository assets. Project
 screens are screenshots, with separately labelled links to the actual products.
 
 ## Viewing
@@ -58,3 +64,46 @@ selection has a short crossfade; reduced motion removes travel. Keyboard
 selection stays immediate.
 
 All new copy and the whole visual direction remain proposals for review.
+
+
+## Visual review
+
+ROUND 2
+Seen in one second: a bold personal proposition beside Bhanu's real products.
+Idea (one sentence): Bhanu's own games and fragrance tools demonstrate the builder.
+Live thing: switch the product in the hero or the five-project feature; browse
+Experience / Education / Leadership; compare light and dark themes.
+Layout words by section: hero=split-stage / credibility=names / work=feature-demo /
+resume=split-list / about=story-and-product / contact=statement.
+Scores: design 8.0 · usability 8.0 · creativity 7.0 · content 8.5 → overall 7.85.
+Caps applied: the reference-specific gradients, rounded navigation, and soft depth
+are explicit user preferences, rather than unsolicited decorations. This is an
+exploratory reference adaptation, not a claim of a novel design language.
+Top three problems from the first review and fixes:
+1. desktop-fold.jpg: backing screenshot ran into the caption. Tightened the layer
+   geometry and removed perspective magnification.
+2. mobile-page-01.jpg: small labels and long close. Raised text to 13px at target
+   widths and shortened the close and fragrance statement.
+3. Source review: entrance fill overrode logo hover. Changed logo entrance fill to
+   backwards so the pointer feedback remains available after entrance.
+
+The final visual inspector reports zero failures at 1440, 1024, 768, and 390px.
+Two warnings remain by choice: the reference uses a broader type scale; no honest
+video is supplied, so the concept uses the real static product screenshots.
+The small 320px header and headings receive an additional compact layout.
+
+Local fonts: Manrope by Mikhail Sharanda and Mirko Velimirovic, distributed by
+Google Fonts under the SIL Open Font License. The license is included in both
+source and Desktop exports. No stock or generated imagery is used.
+
+The existing production build passes. A Git comparison confirms no changes to
+src/, public/, the production index, package files, or Vite configuration. The
+GitHub deployments query returned no deployments for the concept commit.
+
+Interaction validation also passes at 1440, 1024, 768, 390, and 320px: all five
+project images load; exactly one resume panel is visible; arrow keys change tab
+focus and selection; dark theme updates browser chrome; reduced motion leaves no
+active animation; document and navigation remain within the viewport. The
+original b mark responds to pointer hover after its entrance. The Desktop export
+was opened through file:// in a test browser and its dynamic image and bundled
+font both loaded. Physical phone testing remains outside this mockup review.
