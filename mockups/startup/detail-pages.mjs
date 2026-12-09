@@ -34,7 +34,7 @@ function sectionLayout(sections) {
 function gallery(shots, slug) {
   if (!shots?.length) return ''
   return `<section class="detail-media" aria-labelledby="screenshots-heading">
-    <div class="detail-media-heading"><h2 id="screenshots-heading">What it looks like</h2><p>Open a screenshot for a closer look.</p></div>
+    <div class="detail-media-heading"><h2 id="screenshots-heading">Screenshots</h2></div>
     <div class="detail-gallery">${shots.map((shot, index) => `<figure>
       <a href="${escape(assetPath(shot.src))}" target="_blank" rel="noopener noreferrer" data-shot="${index}" data-shot-group="${escape(slug)}" data-shot-caption="${escape(shot.caption)}" data-shot-alt="${escape(shot.alt)}" aria-label="Enlarge screenshot: ${escape(shot.caption)}">
         <img src="${escape(assetPath(shot.src))}" alt="${escape(shot.alt)}" width="1408" height="827" loading="lazy" decoding="async">
@@ -74,20 +74,21 @@ function nextNavigation(kind, next, backHash) {
 
 function projectPage(item, next, data) {
   const sections = []
-  if (item.origin) sections.push(section('why-it-exists', 'Why it exists', paragraph(item.origin)))
-  if (item.ownership) sections.push(section('who-built-it', 'Who built it', paragraph(item.ownership)))
-  if (item.body?.length) sections.push(section('the-build', 'The build', list(item.body)))
-  if (item.pairing) sections.push(section('how-it-connects', 'How it connects', flow(item.pairing, item, data.projects)))
+  if (item.origin) sections.push(section('why-it-exists', 'Context', paragraph(item.origin)))
+  if (item.ownership) sections.push(section('who-built-it', 'My role', paragraph(item.ownership)))
+  if (item.body?.length) sections.push(section('the-build', 'Overview', list(item.body)))
+  if (item.pairing) sections.push(section('how-it-connects', 'Integration', flow(item.pairing, item, data.projects)))
   if (item.usage) {
     // A static preview must not present the production API's fallback as a live count.
     const usage = item.usage.replace('{cambioPlayers} players and ', '')
-    sections.push(section('who-uses-it', 'Who uses it', paragraph(usage)))
+    sections.push(section('who-uses-it', 'Usage', paragraph(usage)))
   }
-  if (item.features?.length) sections.push(section('what-it-does', 'What it does', list(item.features)))
-  if (item.decisions?.length) sections.push(section('product-decisions', 'Product decisions', list(item.decisions)))
-  if (item.technical?.length) sections.push(section('under-the-hood', 'Under the hood', list(item.technical)))
-  if (item.stack?.length) sections.push(section('built-with', 'Built with', tagList(item.stack, 'Technology stack')))
-  if (item.tags?.length) sections.push(section('focus', 'Focus', tagList(item.tags, 'Project focus')))
+  if (item.features?.length) sections.push(section('what-it-does', 'Features', list(item.features)))
+  if (item.decisions?.length) sections.push(section('product-decisions', 'Decisions', list(item.decisions)))
+  if (item.technical?.length) sections.push(section('under-the-hood', 'Implementation', list(item.technical)))
+  if (item.stack?.length) sections.push(section('built-with', 'Stack', tagList(item.stack, 'Technology stack')))
+  const focus = (item.tags ?? []).filter((tag) => !item.stack?.includes(tag))
+  if (focus.length) sections.push(section('focus', 'Focus', tagList(focus, 'Project focus')))
   const projectLinks = [
     ...(item.siteUrl ? [{ label: 'Live Demo', href: item.siteUrl }] : []),
     ...(item.codeUrl ? [{ label: 'Repository', href: item.codeUrl }] : []),
@@ -101,8 +102,6 @@ function projectPage(item, next, data) {
       <header class="detail-header">
         <a class="detail-back" href="/#work"><span aria-hidden="true">←</span> All projects</a>
         <h1>${escape(item.title)}</h1>
-        <p class="detail-overline">${escape(item.meta)}<span aria-hidden="true"> · </span>${escape(item.status === 'live' ? 'Live' : 'Shipped')}</p>
-        <p class="detail-subtitle">${escape(item.subtitle)}</p>
         <p class="detail-summary">${escape(item.summary)}</p>
         ${links(projectLinks)}
       </header>
@@ -115,8 +114,8 @@ function projectPage(item, next, data) {
 
 function experiencePage(item, next) {
   const sections = []
-  if (item.context) sections.push(section('the-engagement', 'The engagement', paragraph(item.context)))
-  if (item.body?.length) sections.push(section('the-work', item.dates.endsWith('Present') ? 'What I do' : 'What I did', list(item.body)))
+  if (item.context) sections.push(section('the-engagement', 'Context', paragraph(item.context)))
+  if (item.body?.length) sections.push(section('the-work', 'Responsibilities', list(item.body)))
   if (item.tags?.length) sections.push(section('focus', 'Focus', tagList(item.tags, 'Experience focus')))
   return {
     path: `experience/${item.slug}/index.html`,
@@ -127,8 +126,7 @@ function experiencePage(item, next) {
         <a class="detail-back" href="/#experience"><span aria-hidden="true">←</span> All experience</a>
         <h1>${escape(item.role)}</h1>
         <p class="detail-company">${escape(item.company)}</p>
-        <p class="detail-overline">${escape(item.dates)}</p>
-        <p class="detail-location">${escape(item.location)}</p>
+        <p class="detail-overline">${escape(item.dates)}<span aria-hidden="true"> · </span>${escape(item.location)}</p>
         <p class="detail-summary">${escape(item.summary)}</p>
         ${links(item.links ?? [])}
       </header>

@@ -33,13 +33,38 @@
     let target;
     try { target = document.getElementById(decodeURIComponent(location.hash.slice(1))); } catch { return; }
     if (!target) return;
-    const panel = target.closest('.resume-panel');
+    const panel = target.closest('.resume-panel, .personal-panel');
     if(panel?.hidden) document.getElementById(panel.getAttribute('aria-labelledby'))?.click();
     let ancestor = target;
     while(ancestor) { if(ancestor.tagName === 'DETAILS') ancestor.open = true; ancestor = ancestor.parentElement; }
     requestAnimationFrame(() => target.scrollIntoView({block:'start'}));
   }
   window.addEventListener('hashchange', revealHash);
+  document.addEventListener('click', event => {
+    if(event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    const link = event.target.closest('a[href]');
+    if(!link) return;
+    const destination = new URL(link.getAttribute('href'), location.href);
+    if(destination.hash && destination.href === location.href) requestAnimationFrame(revealHash);
+  });
+  const personalTabs = [...document.querySelectorAll('.personal-tab')];
+  personalTabs.forEach((tab, index) => {
+    tab.addEventListener('click', () => {
+      personalTabs.forEach(other => {
+        const selected = other === tab;
+        other.setAttribute('aria-selected', String(selected));
+        other.tabIndex = selected ? 0 : -1;
+        document.getElementById(other.getAttribute('aria-controls')).hidden = !selected;
+      });
+    });
+    tab.addEventListener('keydown', event => {
+      const next = event.key === 'ArrowRight' ? (index+1)%personalTabs.length
+        : event.key === 'ArrowLeft' ? (index+personalTabs.length-1)%personalTabs.length
+        : event.key === 'Home' ? 0 : event.key === 'End' ? personalTabs.length-1 : null;
+      if(next === null) return;
+      event.preventDefault();personalTabs[next].focus();personalTabs[next].click();
+    });
+  });
   if(location.hash) revealHash();
 
   const search = $('.search-dialog');

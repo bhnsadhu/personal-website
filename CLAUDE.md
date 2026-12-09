@@ -17,6 +17,10 @@ contact form, deployed on Vercel. Desktop first; phones get a stacked layout.
   the user's decision. The `codex/startup-concept` branch keeps automatic
   deployments disabled. `node mockups/startup/serve.mjs` still serves the
   original visual exploration on port 4317.
+  The current preview uses a concise overview with separate project/experience
+  detail pages, collapsed notes, and personal category tabs. Keep its plain
+  wordmark, upright images, direct copy, and links without hover underlines or
+  decorative arrows. Current preferences are in `mockups/startup/CONCEPT.md`.
 
 - `npm run dev` — Vite dev server (no `/api`; the contact form shows its
   error state locally)

@@ -14,7 +14,7 @@ Unknown URLs return the designed 404 page with HTTP 404.
 
 ## Complete-site verification
 
-- All 14 generated pages, 582 internal links, assets, search anchors, and unique
+- All 14 generated pages, 586 internal links, assets, search anchors, and unique
   IDs pass the static integrity check.
 - All 12 detail pages pass browser checks at 1440, 390, and 320px, including the
   longest role and confidential-company names, screenshot galleries, and hashes.
@@ -26,13 +26,33 @@ Unknown URLs return the designed 404 page with HTTP 404.
   All five films and bottles fit on phones in a deliberate 3+2 arrangement.
 - The remaining inspector advisories are intentional: responsive display type
   creates a broader scale; existing screenshots are the authentic product proof;
-  motion stays concentrated on the brand and product showcase so resume reading
-  and native disclosures remain immediate.
+  the simple wordmark and reading surfaces stay still. Product changes retain
+  short crossfades; reduced motion makes them immediate.
 - Cross-checked the live site's public bundle: no missing notable content beyond
   the shared source data. Its current project and role facts match.
 - The original production build still passes. No production app source, assets,
   routes, or Vercel project settings were changed.
 - Browser tests use Chromium with emulated widths; physical phones were not used.
+
+## Current direction
+
+The latest user preferences supersede the original exploration below:
+
+- Beacons' visual style with Gauri's concise overview and click-through depth.
+- Plain `bhanu` wordmark, direct headings, and short descriptions.
+- All images stay upright. No decorative arrows or hover underlines.
+- Projects and all seven experience entries open their own detail pages.
+- Education and leadership share the resume selector; longer notes start closed.
+- Skills and personal notes start closed. Four personal tabs reveal one category
+  at a time; bottles, posters, and map pins open the matching note.
+- Search and deep links reveal the correct category and disclosure, including
+  when someone closes a note and selects the same picture again.
+
+The initial homepage is now approximately 370 visible words. Current checks pass
+at 1440, 768, 390, and 320px, including keyboard controls, straight screenshots,
+no overflow, closed initial disclosures, and links into hidden personal panels.
+The visual inspector's still-page flag is intentional: the user withdrew the
+animated-logo idea, and decorative entrance motion adds no useful behavior here.
 
 ## Complete-site build
 

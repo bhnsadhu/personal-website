@@ -15,9 +15,9 @@
   });
 
   const previews = [
-    ['Cambio', 'Game night, wherever your friends are.'],
-    ['Accord', 'Find your next favorite fragrance.'],
-    ['ScentLens', 'One bottle photo. A name to go with it.'],
+    ['Cambio', 'Multiplayer card game'],
+    ['Accord', 'Fragrance discovery'],
+    ['ScentLens', 'Fragrance recognition'],
   ];
   const windows = [...document.querySelectorAll('[data-stage]')];
   const previewButtons = [...document.querySelectorAll('[data-preview]')];
@@ -36,8 +36,8 @@
 
   const projects = {
     cambio: {
-      title: 'Bring the table\nto your browser.',
-      summary: 'A four-player card game for when nobody has a deck. Private rooms, live play, and friends on any device.',
+      title: 'Cambio',
+      summary: 'A multiplayer memory card game with private rooms and live play.',
       proof: '140+ rounds played to the finish.',
       image: '../../public/cambio/home.jpg',
       alt: 'Cambio home page with options to create or join a room.',
@@ -45,8 +45,8 @@
       repo: 'https://github.com/bhnsadhu/cambio',
     },
     accord: {
-      title: 'Find your next\nfavorite fragrance.',
-      summary: 'Identify a bottle, understand its notes, and find what to try next. Fragrance discovery, built from my own collecting habit.',
+      title: 'Accord',
+      summary: 'Identify fragrance bottles, explore notes, and get recommendations.',
       proof: 'Bottle recognition powered by ScentLens.',
       image: '../../public/accord/fragrance.jpg',
       alt: 'An Accord fragrance profile with notes, bottle details, and discovery tools.',
@@ -54,8 +54,8 @@
       repo: 'https://github.com/bhnsadhu/accord',
     },
     scentlens: {
-      title: 'A bottle photo.\nA name to match.',
-      summary: 'The recognition model behind Accord’s scanner. Upload a fragrance bottle photo and find its match in the catalog.',
+      title: 'ScentLens',
+      summary: 'Recognizes fragrances from bottle photos. Powers Accord’s scanner.',
       proof: 'Searches across 24,642 fragrances.',
       image: '../../public/scentlens/result.jpg',
       alt: 'ScentLens recognition result with a bottle photograph and matching fragrance.',
@@ -63,8 +63,8 @@
       repo: 'https://github.com/bhnsadhu/scent-lens',
     },
     dishwise: {
-      title: 'Pick dinner.\nKnow why.',
-      summary: 'Scan a restaurant menu and get picks ranked for your taste, with reasons you can check behind every score.',
+      title: 'Dishwise',
+      summary: 'Scans restaurant menus and ranks dishes for your taste, with reasons for each score.',
       proof: 'Menu photos are read on your device.',
       image: '../../public/dishwise/menu.jpg',
       alt: 'A Dishwise menu ranked for a taste profile, with explanations for each recommendation.',
@@ -72,8 +72,8 @@
       repo: 'https://github.com/bhnsadhu/dishwise',
     },
     replay: {
-      title: 'You know this one.\nName that song.',
-      summary: 'A live guess-the-song game. One screen plays the music, every phone is a buzzer, and the quickest correct answers win.',
+      title: 'Replay',
+      summary: 'A multiplayer music quiz. One screen plays the song; each phone is a buzzer.',
       proof: 'Party rooms, remote play, and solo rounds.',
       image: '../../public/replay/round.jpg',
       alt: 'Replay in a round, showing a waveform, four answers, and a timer.',
