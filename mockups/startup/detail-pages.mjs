@@ -67,7 +67,7 @@ function tagList(items, label) {
 function nextNavigation(kind, next, backHash) {
   const label = kind === 'projects' ? next.title : `${next.role} · ${next.company}`
   return `<nav class="detail-pagination" aria-label="${kind === 'projects' ? 'Project' : 'Experience'} navigation">
-    <a href="/#${backHash}" class="detail-return"><span aria-hidden="true">←</span> ${kind === 'projects' ? 'All projects' : 'All experience'}</a>
+    <a href="/${backHash === 'work' ? 'projects' : 'work'}/" class="detail-return"><span aria-hidden="true">←</span> ${kind === 'projects' ? 'All projects' : 'All experience'}</a>
     <a class="detail-next" href="${internalPath(kind, next.slug)}"><span>Next ${kind === 'projects' ? 'project' : 'experience'}</span><strong>${escape(label)}</strong><span class="detail-next-arrow" aria-hidden="true">→</span></a>
   </nav>`
 }
@@ -100,7 +100,7 @@ function projectPage(item, next, data) {
     description: item.summary,
     content: `<article class="detail-page wrap" data-detail-kind="project">
       <header class="detail-header">
-        <a class="detail-back" href="/#work"><span aria-hidden="true">←</span> All projects</a>
+        <a class="detail-back" href="/projects/"><span aria-hidden="true">←</span> All projects</a>
         <h1>${escape(item.title)}</h1>
         <p class="detail-summary">${escape(item.summary)}</p>
         ${links(projectLinks)}
@@ -123,7 +123,7 @@ function experiencePage(item, next) {
     description: item.summary,
     content: `<article class="detail-page wrap" data-detail-kind="experience">
       <header class="detail-header">
-        <a class="detail-back" href="/#experience"><span aria-hidden="true">←</span> All experience</a>
+        <a class="detail-back" href="/work/"><span aria-hidden="true">←</span> All experience</a>
         <h1>${escape(item.role)}</h1>
         <p class="detail-company">${escape(item.company)}</p>
         <p class="detail-overline">${escape(item.dates)}<span aria-hidden="true"> · </span>${escape(item.location)}</p>

@@ -12,6 +12,9 @@
   }
   syncTheme();
   theme.addEventListener('click', () => {
+    document.documentElement.dataset.theme = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+    $('meta[name="theme-color"]').content = document.documentElement.dataset.theme === 'dark' ? '#18181a' : '#f5f5f3';
+    syncTheme();
     try { localStorage.setItem('bhanu-startup-theme', document.documentElement.dataset.theme); } catch {}
   });
 
@@ -47,24 +50,28 @@
     const destination = new URL(link.getAttribute('href'), location.href);
     if(destination.hash && destination.href === location.href) requestAnimationFrame(revealHash);
   });
-  const personalTabs = [...document.querySelectorAll('.personal-tab')];
-  personalTabs.forEach((tab, index) => {
-    tab.addEventListener('click', () => {
-      personalTabs.forEach(other => {
-        const selected = other === tab;
-        other.setAttribute('aria-selected', String(selected));
-        other.tabIndex = selected ? 0 : -1;
-        document.getElementById(other.getAttribute('aria-controls')).hidden = !selected;
+  function connectTabs(selector) {
+    const tabs = [...document.querySelectorAll(selector)];
+    tabs.forEach((tab,index) => {
+      tab.addEventListener('click', () => {
+        tabs.forEach(other => {
+          const selected = other === tab;
+          other.setAttribute('aria-selected',String(selected));
+          other.tabIndex = selected ? 0 : -1;
+          document.getElementById(other.getAttribute('aria-controls')).hidden = !selected;
+        });
+      });
+      tab.addEventListener('keydown', event => {
+        const next = event.key === 'ArrowRight' ? (index+1)%tabs.length
+          : event.key === 'ArrowLeft' ? (index+tabs.length-1)%tabs.length
+          : event.key === 'Home' ? 0 : event.key === 'End' ? tabs.length-1 : null;
+        if(next === null) return;
+        event.preventDefault();tabs[next].focus();tabs[next].click();
       });
     });
-    tab.addEventListener('keydown', event => {
-      const next = event.key === 'ArrowRight' ? (index+1)%personalTabs.length
-        : event.key === 'ArrowLeft' ? (index+personalTabs.length-1)%personalTabs.length
-        : event.key === 'Home' ? 0 : event.key === 'End' ? personalTabs.length-1 : null;
-      if(next === null) return;
-      event.preventDefault();personalTabs[next].focus();personalTabs[next].click();
-    });
-  });
+  }
+  connectTabs('.resume-tab');
+  connectTabs('.personal-tab');
   if(location.hash) revealHash();
 
   const search = $('.search-dialog');

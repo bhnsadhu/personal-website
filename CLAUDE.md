@@ -17,8 +17,10 @@ contact form, deployed on Vercel. Desktop first; phones get a stacked layout.
   the user's decision. The `codex/startup-concept` branch keeps automatic
   deployments disabled. `node mockups/startup/serve.mjs` still serves the
   original visual exploration on port 4317.
-  The current preview uses a concise overview with separate project/experience
-  detail pages, collapsed notes, and personal category tabs. Keep its plain
+  The current preview is primarily Gauri-inspired: compact portrait introduction,
+  three project previews, and a Skills / Resume / Where snapshot. Dedicated Work,
+  Projects, and About pages hold the full content; twelve project/experience
+  detail routes remain available. Keep its plain
   wordmark, upright images, direct copy, and links without hover underlines or
   decorative arrows. Current preferences are in `mockups/startup/CONCEPT.md`.
 
