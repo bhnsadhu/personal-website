@@ -1,4 +1,34 @@
-# Startup concept — exploration only
+# Startup design preview
+
+The user selected the Beacons + Gauri direction for a complete, separately hosted
+preview. This does not authorize replacing bhanusadhu.com or merging into main.
+
+## Complete-site build
+
+- `npm run build:startup` generates 14 static pages in `output/startup-site/`:
+  home, five projects, seven experience entries, and a real 404 page.
+- `npm run verify:startup` checks internal links, assets, search targets, anchors,
+  duplicate IDs, headings, unfinished content, and crawler rules.
+- `npm run preview:startup` serves this build at http://127.0.0.1:4320/.
+- Content comes from `src/data`, plus the existing Natural Earth dot map. All
+  roles, leadership, education, 89 skills, two credentials, personal favorites,
+  photos, screenshots, and contact links use the existing site's content.
+- Native disclosures keep the longer content manageable. Project and experience
+  details stay inside the new design; search, mobile navigation, screenshot
+  galleries, theme persistence, and keyboard navigation connect the full site.
+- The generated directory contains only static output and referenced public
+  assets. There are no functions, databases, third-party fonts, analytics, or
+  simulated contact submissions. Contact opens the visitor's email application.
+- Preview pages and robots exclude search indexing. The separate Vercel project
+  enables AI Crawlers = Deny; AI Assistants remains off.
+- The original production app and original project link stay unchanged. Deploy
+  only from `output/startup-site/` linked to `bhanu-startup-preview`.
+
+The earlier exploration and research notes follow for design context.
+
+---
+
+## Original exploration
 
 This is a standalone visual mockup, not an approved replacement for the website.
 The production entry point, content, routes, and styles remain unchanged. Vercel

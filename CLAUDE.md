@@ -7,10 +7,16 @@ contact form, deployed on Vercel. Desktop first; phones get a stacked layout.
 
 ## Commands
 
-- Exploratory startup mockup: `node mockups/startup/serve.mjs` (local only).
-  `mockups/startup/` is a standalone, unapproved Beacons-inspired concept, outside
-  the production entry graph. The `codex/startup-concept` branch disables its
-  Vercel Git deployments. Do not integrate or publish it without a user decision.
+- Startup design preview: `npm run build:startup`, `npm run verify:startup`,
+  then `npm run preview:startup` (http://127.0.0.1:4320).
+  `mockups/startup/` builds a separate static site in `output/startup-site/`,
+  using all content from `src/data`. It is authorized for a separate preview
+  deployment to the `bhanu-startup-preview` Vercel project only. The original
+  personal-website project and bhanusadhu.com remain unchanged. Do not deploy
+  this output from the repository root or merge the design into main without
+  the user's decision. The `codex/startup-concept` branch keeps automatic
+  deployments disabled. `node mockups/startup/serve.mjs` still serves the
+  original visual exploration on port 4317.
 
 - `npm run dev` — Vite dev server (no `/api`; the contact form shows its
   error state locally)
