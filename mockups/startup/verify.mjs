@@ -41,4 +41,7 @@ for(const item of JSON.parse(await readFile(path.join(root,'search.json'),'utf8'
 const robots=await readFile(path.join(root,'robots.txt'),'utf8');
 assert(/User-agent: GPTBot/.test(robots)&&/User-agent: \*\s+Disallow: \//.test(robots),'Crawler protection missing');
 assert.equal(htmlFiles.length,14,'Expected home, 12 detail pages, and 404');
+const routing=JSON.parse(await readFile(path.join(root,'.vercel/output/config.json'),'utf8'));
+assert.equal(routing.version,3);
+assert.deepEqual(routing.routes.at(-1),{src:'/(.*)',dest:'/404.html',status:404},'Unknown routes must return the custom 404');
 console.log(`Verified ${htmlFiles.length} pages, ${localLinks} local links, all search targets, and crawler rules.`);

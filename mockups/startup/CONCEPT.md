@@ -3,6 +3,37 @@
 The user selected the Beacons + Gauri direction for a complete, separately hosted
 preview. This does not authorize replacing bhanusadhu.com or merging into main.
 
+## Hosted preview
+
+https://bhanu-startup-preview.vercel.app/
+
+Deployment: `dpl_H2zBLcEA6oLzzdp6sxYmSLE5zG32` on the separate
+`bhanu-startup-preview` Vercel project. Standard browser request returns 200;
+GPTBot returns 403. The published robots file includes the named bot block.
+Unknown URLs return the designed 404 page with HTTP 404.
+
+## Complete-site verification
+
+- All 14 generated pages, 582 internal links, assets, search anchors, and unique
+  IDs pass the static integrity check.
+- All 12 detail pages pass browser checks at 1440, 390, and 320px, including the
+  longest role and confidential-company names, screenshot galleries, and hashes.
+- Homepage controls pass at 1440, 1024, 768, 390, and 320px: all project choices,
+  all resume tabs, expanded disclosures, keyboard navigation, search, the mobile
+  menu, map pins, persisted theme, and reduced motion. No horizontal overflow.
+- Final visual review at 1440, 1024, 768, and 390px: no measurement failures.
+  The first pass's small text, clipped shelves, and tablet alignment are fixed.
+  All five films and bottles fit on phones in a deliberate 3+2 arrangement.
+- The remaining inspector advisories are intentional: responsive display type
+  creates a broader scale; existing screenshots are the authentic product proof;
+  motion stays concentrated on the brand and product showcase so resume reading
+  and native disclosures remain immediate.
+- Cross-checked the live site's public bundle: no missing notable content beyond
+  the shared source data. Its current project and role facts match.
+- The original production build still passes. No production app source, assets,
+  routes, or Vercel project settings were changed.
+- Browser tests use Chromium with emulated widths; physical phones were not used.
+
 ## Complete-site build
 
 - `npm run build:startup` generates 14 static pages in `output/startup-site/`:
@@ -10,6 +41,9 @@ preview. This does not authorize replacing bhanusadhu.com or merging into main.
 - `npm run verify:startup` checks internal links, assets, search targets, anchors,
   duplicate IDs, headings, unfinished content, and crawler rules.
 - `npm run preview:startup` serves this build at http://127.0.0.1:4320/.
+- The build also emits `.vercel/output/` with explicit static routes. Publish
+  with `vercel deploy --prebuilt --prod --cwd output/startup-site` after verifying
+  that its `.vercel/project.json` still names `bhanu-startup-preview`.
 - Content comes from `src/data`, plus the existing Natural Earth dot map. All
   roles, leadership, education, 89 skills, two credentials, personal favorites,
   photos, screenshots, and contact links use the existing site's content.

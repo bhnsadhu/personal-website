@@ -59,4 +59,19 @@ for(const asset of assets){
   if(!actual.startsWith(base+path.sep))throw Error(`Asset escapes public folder: ${asset}`);
   const dest=path.join(output,'assets',asset);await mkdir(path.dirname(dest),{recursive:true});await copyFile(actual,dest);
 }
+// Explicit static routing keeps unknown URLs from falling back to the homepage.
+const prebuilt = path.join(output,'.vercel/output');
+const staticRoot = path.join(prebuilt,'static');
+const publishedFiles = [...files.keys()].filter(file => !['vercel.json','package.json'].includes(file));
+for(const relative of [...publishedFiles,...[...assets].map(asset=>`assets/${asset}`)]) {
+  const dest=path.join(staticRoot,relative);await mkdir(path.dirname(dest),{recursive:true});await copyFile(path.join(output,relative),dest);
+}
+await writeFile(path.join(prebuilt,'config.json'),JSON.stringify({version:3,routes:[
+  {src:'/(.*)',headers:{'X-Robots-Tag':'noindex, nofollow, noarchive','X-Content-Type-Options':'nosniff','Referrer-Policy':'strict-origin-when-cross-origin','X-Frame-Options':'DENY'},continue:true},
+  {src:'/assets/(.*)',headers:{'Cache-Control':'public, max-age=86400'},continue:true},
+  {src:'/',dest:'/index.html'},
+  ...pages.filter(page=>page.path.includes('/')).map(page=>({src:`/${page.path.replace(/\/index\.html$/,'')}/?`,dest:`/${page.path}`})),
+  {handle:'filesystem'},
+  {src:'/(.*)',dest:'/404.html',status:404},
+]},null,2));
 console.log(`Built ${pages.length} pages and ${assets.size} assets → ${output}`);
