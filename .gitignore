@@ -13,3 +13,4 @@ dist
 # Scratch output and design-critique notes from working sessions.
 output/
 .impeccable/critique/
+.taste-skill/
