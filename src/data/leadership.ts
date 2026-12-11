@@ -19,7 +19,7 @@ export const leadership: Leadership[] = [
     progression: [
       { role: 'Vice President', dates: 'Dec 2026 — Present' },
       { role: 'Product Management Lead', dates: 'From Oct 2026' },
-      { role: 'Product Management Fellow', dates: 'From Aug 2026' },
+      { role: 'Product Management Fellow', dates: 'Aug 2026 — Sep 2026' },
     ],
     summary: 'Leading marketing and recruitment strategy for the largest product organization on campus.',
     body: [
