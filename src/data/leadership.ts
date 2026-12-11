@@ -21,7 +21,7 @@ export const leadership: Leadership[] = [
       { role: 'Product Management Lead', dates: 'From Oct 2026' },
       { role: 'Product Management Fellow', dates: 'From Aug 2026' },
     ],
-    summary: 'Leading marketing and recruitment strategy to cultivate the next generation of product leaders on campus.',
+    summary: 'Leading marketing for the largest product organization on campus, after leading a client team for a YC-backed startup.',
     body: [
       'Lead marketing across brand, social, content, and recruitment, making product approachable for students in every major.',
       "Building Product Space's TikTok from the ground up and growing its Instagram with short-form video on events, client work, and member culture.",
